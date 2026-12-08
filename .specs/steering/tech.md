@@ -5,7 +5,7 @@
 - **Language:** TypeScript 5
 - **Framework:** Next.js 16.3.6 with the App Router, building with Turbopack
 - **UI:** React 19.2.8 and Tailwind CSS 4
-- **Content:** `@next/mdx`, `remark-frontmatter`, and `js-yaml`
+- **Content:** `@next/mdx`, `remark-frontmatter`, `remark-math` with `rehype-katex`, and `js-yaml`
 - **Analytics:** PostHog, through `posthog-js`
 - **Contact form:** Tally embed
 - **Database:** none
