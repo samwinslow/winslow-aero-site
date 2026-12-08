@@ -9,13 +9,13 @@ archived: false
 
 Here are a few mental math shortcuts for unit conversions and situations you might encounter while flying.
 
-There are some situations where it makes sense to perform a rigorous calculation: weight and balance, pre-flight route and performance planning come to mind. You have ample time to use a calculator before making decisions on those types of problems. While in flight, though, rules of thumb help to reduce distraction and mental effort. A close-enough answer is often fine.
+There are some situations where it makes sense to perform rigorous calculations: weight and balance, pre-flight route and performance planning come to mind. You have ample time to use a calculator before making decisions on those types of problems. While in flight, though, rules of thumb help to reduce distraction and mental effort. A close-enough answer is often fine.
 
 This article will focus mostly on imperial distance and weight units since these are what we use to fly in the U.S. and what you are likely to be tested on in an FAA checkride.
 
-Most POH/AFMs contain tables in the front for precise unit conversion when required; this includes conversion to metric (international) units, etc.
+Most POH/AFMs contain tables in the front for precise unit conversion, including conversion to metric (international) units, etc.
 
-## Distance and rate
+## Distance units
 
 To convert from **nautical to statute miles**, $\text{NM} \times 1.15 \approx \text{SM}$.
 
@@ -28,12 +28,6 @@ Example: 123 NM to SM.
 - Half of that is 6. (This gets you 5%.)
 - Add them together: 123 + 12 + 6 = **141 SM**
 - _Actual answer 141.54_
-
-Example: 248 NM to SM.
-- 10% of 248 is about 25.
-- Half of that is about 13.
-- Add them together: 248 + 25 + 13 = **286 SM**
-- _Actual answer 285.39_
 
 When you're working with values over roughly 100, dropping the intermediate decimals doesn't affect the result very much.
 
@@ -50,20 +44,17 @@ Example: 141 SM to NM.
 - The low estimate (15% less) is 141 – 21 = **120 NM**
 - _The actual answer, 122.52, sits on the low side of this range._
 
-Example: 89 SM to NM.
-- 10% of 89 is about 9.
-- Half of that is about 5.
-- The high estimate (10% less) is 89 – 9 = **80 NM**
-- The low estimate (15% less) is 5 less = **75 NM**
-- _The actual answer, 77.33, sits toward the middle of this range._
-
-Again, if you have the time or the brainpower to do a more accurate conversion, more power to you. We can bracket the right answer pretty closely by this trick, at least.
-
----
+Again, if you have the time or the brainpower to do a more accurate conversion, more power to you. We can bracket the right answer pretty closely by this trick.
 
 These conversions work for rates, too (1 knot, kt = 1 NM/hr, 1 mph = 1 SM/hr).
 
-Sometimes, it helps to think in terms of distance covered per minute rather than per hour. This just means changing the rate time unit.
+---
+
+## Distance, rate, and time
+
+Distance = rate × time.
+
+Sometimes, it helps to think about rate in terms of distance covered per minute rather than per hour. This is just another unit conversion.
 
 $$
 \dfrac{\text{NM}}{\text{hr}} \times \dfrac{1 \text{hr}}{60 \text{min}} = \dfrac{\text{NM}}{\text{min}}
@@ -71,7 +62,7 @@ $$
 
 It follows that 60 kts = 1 NM/min, 90 kts = 1.5 NM/min, 120 kts = 2 NM/min.
 
-For me, I keep these nice values memorized, and round my speeds in flight to them rather than actually divide by 60 in my head.
+I keep these nice values memorized, and round my speeds in flight to them rather than actually divide by 60 in my head.
 
 Example: How much distance will you cover in 18 minutes at a groundspeed of 89 kt?
 - 89 is about 90. Use 1.5 NM/min.
@@ -100,3 +91,47 @@ To divert 20 NM, it will take 12 min; 30 NM, 18 min.
 
 Example: How many minutes will it take you to divert to a point 10 NM away at your current groundspeed of 105 kt?
 
+---
+
+Practice questions:  See if you can do these mentally.
+
+1. 248 NM to SM
+2. 89 SM to NM
+3. At 120 kt groundspeed (GS), how much distance will you cover in 21 min?
+4. At 100 kt GS, how long will it take you to divert to an airport 25 NM away?
+5. At 90 kt GS, how much distance will you cover in 1 hour 40 min?
+6. **Bonus** Your true airspeed in cruise is 110 kt and you are flying into a constant 10-knot headwind. You see a thunderstorm ahead and turn 180 degrees to return to your home airport, which is now 36 miles away. How long will it take to get there?
+
+---
+
+## Descent planning
+
+You're cruising along. How do you decide how far out to begin your descent? Ideally, you've plotted your top-of-descent already, taking into account forecast weather and performance.
+
+Let's say you haven't done that planning, or are diverting somewhere you didn't plan to fly to. Then what?
+
+There's a rule of thumb, assuming no wind: **Start your descent 3 NM out for every 1,000 ft of altitude to lose**.
+
+Example:
+- Cruise alt. 9,500 ft MSL
+- Target alt. 1,500 ft MSL
+- (8,000 ft to lose)
+- 8 × 3 = **24 NM** from target.
+
+At 120 kt groundspeed, which is 2 NM/minute, it will take us 12 min to descend. To lose 8,000 ft in 12 min, our vertical speed required (VSR) is 8000 ft / 12 min = 667 fpm.
+
+At 90 kt GS, which is 1.5 NM/min, it will take us 16 min to descend. To lose 8,000 ft in 16 min, our VSR = 500 fpm.
+
+It helps to know a ballpark rate-of-descent and airspeed that works in most situations. In many light trainers, 90 KTAS and 500 fpm is comfortable. It may keep us below $V_{FE}$ and $V_A$ (double-check limitations in the POH), and in a no-wind situation where GS = TAS, it works out nicely to use this "rule of 3."
+
+Another example:
+- Cruise alt. 3,000 ft MSL
+- Target alt. Sea level
+- (3,000 ft to lose)
+- 3 × 3 = **9 NM** from target.
+
+At 90 kt GS, it will take us 6 min to descend. Our VSR is still 3,000 / 6 = 500 fpm.
+
+Let's say instead you want to be at **1,000 ft MSL two miles from the destination**, so that you can join the traffic pattern. In this example, you now only have to lose 2,000 ft. Let's say you also want to still fly that 500 fpm profile.
+
+Now it's just another rate-time-distance problem. In this case, start your descent 4 minutes out from that point in space. Since your speed is 1.5 NM/min, your descent should begin 6 miles out from that point, or a total of 6 + 2 = 8 NM from the destination.
