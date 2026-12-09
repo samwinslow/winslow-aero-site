@@ -19,7 +19,10 @@ const nextConfig: NextConfig = {
 };
 
 const withMDX = createMDX({
-  options: { remarkPlugins: ["remark-frontmatter"] },
+  options: {
+    remarkPlugins: ["remark-frontmatter", "remark-math"],
+    rehypePlugins: ["rehype-katex"],
+  },
 });
 
 export default withMDX(nextConfig);

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import "katex/dist/katex.min.css";
 import ContactButton from "../../components/ContactButton";
 import { formatDate, getArticle, getArticleSlugs } from "../articles";
 import { blogMetadata } from "../metadata";

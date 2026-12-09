@@ -40,6 +40,15 @@ A `#` heading renders as an `h1` after the page title, so don't repeat the title
 
 This is CommonMark only, with no GitHub Flavored Markdown. Bare URLs don't become links.
 
+## Math
+
+Math is written in LaTeX and rendered with KaTeX at build time.
+
+- Inline: `$\frac{a}{b}$`
+- Display: `$$` on its own line, the formula, then `$$` on its own line
+
+Braces inside math need no escaping. A literal dollar sign in prose, like a price, needs escaping as `\$`, or two of them in one paragraph become a formula.
+
 Articles need no MDX components, and contain no `import`, `export`, or JSX.
 
 Don't use these:
