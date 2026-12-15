@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/about` },
     { url: `${siteUrl}/contact` },
     { url: `${siteUrl}/posts`, lastModified: latestPostDate },
+    { url: `${siteUrl}/tools/runway-sight-picture` },
     ...articles.map((article) => ({
       url: `${siteUrl}/posts/${article.slug}`,
       lastModified: article.date,

@@ -5,6 +5,9 @@
   --foreground: #171717;
   --brand-blue: #1616cc;
   --brand-aqua: #109393;
+  /* Height of the sticky site header: py-4 padding + 32px icon buttons +
+     1px bottom border. Update if Header.tsx's sizing changes. */
+  --header-height: 65px;
 }
 
 @theme inline {
@@ -31,4 +34,10 @@ iframe#nl-badge-frame {
   display: none !important;
   opacity: 0 !important;
   visibility: hidden !important;
+}
+
+/* Pages whose <main> has data-hide-footer, such as full-screen tool embeds,
+   leave out the site footer. */
+body:has(main[data-hide-footer]) > footer {
+  display: none;
 }
